@@ -78,6 +78,11 @@ then write a new `status.json` like:
 }
 ```
 
+Note: `mcstatus` ≥ 1.x returns `players: null` for Bedrock status responses (the Bedrock
+player list isn't exposed in that query), so the snapshot may show `"players": null` — that
+means "player count unavailable", not "offline". The `ok`/`*_open` flags are the reliable liveness
+signal.
+
 Commit and push the updated file; the site picks it up on reload (the page fetches it with a
 cache-buster).
 
