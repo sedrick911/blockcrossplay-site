@@ -41,6 +41,8 @@ not start the Minecraft server.
    ```
 3. In the repo: **Settings → Pages → Build and deployment → Source: Deploy from a branch →
    Branch: `main` / `(root)` → Save**.
+4. If you create the repo from the command line instead, `gh` must be authenticated first
+   (`gh auth login` — you do this yourself; this project does not collect tokens).
 4. Wait a minute, then open `https://<your-user>.github.io/blockcrossplay-site/`.
 
 (If you prefer the site at the root of a user/org repo, name the repo `<your-user>.github.io`.)
