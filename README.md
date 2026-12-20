@@ -19,10 +19,10 @@ not start the Minecraft server.
 ## Before sharing the link
 
 1. Replace the placeholder address in `assets/app.js`:
-   `const SERVER_IP = "YOUR.SERVER.IP";`
+   `const SERVER_IP = "<your server IP or domain>";`
    Put your server's real public IP or domain here (no `http://`, no port).
-2. Replace `YOUR.SERVER.IP` in `index.html` with the same address (two places, in the Java and
-   Bedrock instructions).
+2. Replace the same placeholder in `index.html` with that address (two places, in the
+   Java and Bedrock instructions).
 3. Make sure the server itself is actually hosted somewhere players can reach (see below), and
    that the whitelist has been updated with players' usernames. The page is informational; it
    does not grant access.
