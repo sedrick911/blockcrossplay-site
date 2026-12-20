@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-12-20T07:48:50Z",
+  "java_port": 25565,
+  "bedrock_port": 19132,
+  "java_tcp_open": true,
+  "bedrock_udp_open": true,
+  "java": {
+    "ok": true,
+    "version": "Paper 1.21.11",
+    "protocol": 774,
+    "players": 0,
+    "max": 20,
+    "motd": "Java + Bedrock crossplay | free 24/7 server | survival & creative"
+  },
+  "bedrock": {
+    "ok": true,
+    "version": "26.71",
+    "protocol": 2259,
+    "players": 0,
+    "max": null,
+    "motd": "\"Java + Bedrock crossplay | free 24/7 server | survival & creative\""
+  },
+  "motd": "Java + Bedrock crossplay | free 24/7 server | survival & creative",
+  "max_players": 20
+}

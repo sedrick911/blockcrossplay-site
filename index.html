@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlockCrossplay — Free 24/7 Java + Bedrock Minecraft Server</title>
+<meta name="description" content="A free, always-on Minecraft server where Java Edition and Bedrock Edition players play together. Survival and creative, backups, anti-griefing. Join on PC, mobile, or console.">
+<meta property="og:title" content="BlockCrossplay — Free Java + Bedrock Minecraft Server">
+<meta property="og:description" content="Play together across PC, mobile, and console. Free 24/7 survival &amp; creative server.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><span class="mark">⬡</span> BlockCrossplay</a>
+    <nav class="nav-links">
+      <a href="#connect">Connect</a>
+      <a href="#features">Features</a>
+      <a href="#plugins">Plugins</a>
+      <a href="#hosting">Free hosting</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-small" href="#connect">Join the server</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="pill">Free · 24/7 · Java + Bedrock crossplay</p>
+        <h1>Play together on <span class="grad">PC, mobile &amp; console</span>.</h1>
+        <p class="lead">One shared world. Paper performance, GeyserMC crossplay, and Floodgate Xbox login so a Bedrock player can join the same Survival or Creative world as your Java friends — no mods required on their side.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#connect">Get the IP &amp; port</a>
+          <a class="btn btn-ghost" href="#features">What’s included</a>
+        </div>
+        <ul class="quickfacts">
+          <li><strong>20</strong> max players</li>
+          <li><strong>Survival + Creative</strong></li>
+          <li><strong>Automatic</strong> backups</li>
+          <li><strong>Anti-griefing</strong> (CoreProtect)</li>
+        </ul>
+      </div>
+      <div class="hero-card" aria-label="Server connection details">
+        <div class="hc-head">Server status</div>
+        <div class="hc-row"><span>Java port (PC)</span><code id="javaPort">25565</code></div>
+        <div class="hc-row"><span>Bedrock port (mobile/console)</span><code>19132</code></div>
+        <div class="hc-row"><span>Version</span><span>Paper 1.21.11 / Bedrock 1.21.x</span></div>
+        <div class="hc-row"><span>Game modes</span><span>Survival, Creative</span></div>
+        <div class="hc-row"><span>Difficulty</span><span>Normal</span></div>
+        <div class="hc-actions">
+          <button class="btn btn-small" type="button" data-copy="java">Copy Java address</button>
+          <button class="btn btn-small btn-ghost" type="button" data-copy="bedrock">Copy Bedrock address</button>
+        </div>
+        <div class="hc-note" id="liveNote">
+          This static page (GitHub Pages) has no backend, so it cannot check the server live.
+          It will show the last verified probe once status.json is available.
+        </div>
+        <button class="btn btn-block" id="refreshBtn" type="button">Refresh last-verified data</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="connect" class="section">
+    <div class="wrap">
+      <h2>How to connect</h2>
+      <p class="section-sub">Use the same address for Java and Bedrock players; the port tells the client which protocol to use.</p>
+
+      <div class="tabs" role="tablist">
+        <button class="tab active" role="tab" aria-selected="true" data-tab="java">Minecraft: Java Edition</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="bedrock">Minecraft: Bedrock Edition</button>
+      </div>
+
+      <div class="tabpane active" id="pane-java" role="tabpanel">
+        <ol>
+          <li>Open Minecraft Java and choose <strong>Multiplayer → Add Server</strong>.</li>
+          <li>Server address: <code>YOUR.SERVER.IP</code> &nbsp; Port: <code>25565</code> (leave blank if using the default port).</li>
+          <li>Save, then join. You must be on the whitelist — ask an admin to add your username.</li>
+        </ol>
+        <div class="callout"><strong>PC / laptop players:</strong> Java Edition only. If you own Minecraft on a console or mobile, use the Bedrock tab instead.</div>
+      </div>
+
+      <div class="tabpane" id="pane-bedrock" role="tabpanel">
+        <ol>
+          <li>Open Minecraft Bedrock (mobile, console, or Windows). Choose <strong>Servers → Add server</strong>.</li>
+          <li>Server name: anything. Server address: <code>YOUR.SERVER.IP</code> &nbsp; Port: <code>19132</code>.</li>
+          <li>Join. Bedrock players sign in with their Xbox Live account, which Floodgate uses to place them in the same world.</li>
+        </ol>
+        <div class="callout"><strong>Free/cheap alternative:</strong> you can also add it via <code>play.YOUR.SERVER</code> style DNS if a domain is set up; otherwise use the raw IP and port above.</div>
+      </div>
+
+      <div class="callout warn"><strong>Whitelist notice:</strong> this server is whitelisted (<code>white-list=true</code>). To join, send your Minecraft username to the server owner so they can add you. Bans and permissions are managed by the admins.</div>
+    </div>
+  </section>
+
+  <section id="features" class="section alt">
+    <div class="wrap">
+      <h2>What’s included</h2>
+      <div class="grid">
+        <div class="card"><h3>True crossplay</h3><p>GeyserMC bridges Bedrock into the Java server; Floodgate handles Xbox login. One world, one economy of ideas.</p></div>
+        <div class="card"><h3>Survival &amp; Creative</h3><p>Default is Survival on Normal difficulty. Creative is available where permitted by admins.</p></div>
+        <div class="card"><h3>Anti-griefing</h3><p>CoreProtect logs block changes so accidental or malicious damage can be rolled back.</p></div>
+        <div class="card"><h3>Automatic backups</h3><p>Worlds and server data are backed up on a schedule and rotated. You can restore a backup if something goes wrong.</p></div>
+        <div class="card"><h3>Admin tools</h3><p>Whitelist, bans, permissions (LuckPerms), and console access let admins keep the server safe and friendly.</p></div>
+        <div class="card"><h3>Custom spawn</h3><p>A designated spawn area keeps new players oriented; admins can adjust it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="plugins" class="section">
+    <div class="wrap">
+      <h2>Mods &amp; plugins</h2>
+      <p class="section-sub">The server runs Paper (a high-performance Minecraft server) with these plugins installed:</p>
+      <ul class="chips">
+        <li><strong>EssentialsX</strong> — useful commands and home/warp features</li>
+        <li><strong>WorldEdit</strong> — building and terrain editing for admins/creative</li>
+        <li><strong>LuckPerms</strong> — permission management</li>
+        <li><strong>CoreProtect</strong> — block-change logging and rollbacks</li>
+        <li><strong>GeyserMC</strong> — Bedrock ↔ Java bridge</li>
+        <li><strong>Floodgate</strong> — Xbox login for Bedrock players</li>
+      </ul>
+      <div class="grid two">
+        <div class="card"><h3>Java mods vs Bedrock add-ons</h3><p>Java Edition uses mods/plugins that run on the server (e.g. Forge/Fabric/NeoForge mods, Paper plugins). Bedrock Edition uses add-ons (behavior packs, resource packs, world packs) applied inside a world or marketplace content. They are different formats and are not interchangeable — a Java mod will not load on Bedrock, and a Bedrock add-on will not load on Java. Crossplay works because Geyser translates between the two game protocols, not because it makes mods compatible.</p></div>
+        <div class="card"><h3>Installing things</h3><p>Admins install plugins server-side (restart needed). Bedrock players add content through their own client/world. Requests go through the owner/admin; the server is whitelisted and moderated.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hosting" class="section alt">
+    <div class="wrap">
+      <h2>Free hosting — and its limits (honest version)</h2>
+      <p class="section-sub">This server is built to run on free-tier infrastructure. Free tiers are genuinely free, but they come with real constraints. Here’s what to expect so there are no surprises.</p>
+      <div class="grid">
+        <div class="card"><h3>Resource caps</h3><p>Free tiers usually cap CPU, RAM, and/or storage. A Paper server with several plugins needs enough RAM (this setup targets ~2 GB min, 4 GB max) and a modest CPU. Heavy players/plugins can hit those caps.</p></div>
+        <div class="card"><h3>Uptime &amp; reboots</h3><p>Free tiers may idle-shutdown, restart, or sleep when inactive. “24/7” is only as reliable as the free plan’s policies. Expect occasional restarts; backups protect your world.</p></div>
+        <div class="card"><h3>Port &amp; networking</h3><p>Some free hosts require you to run on their assigned ports or support only certain ports. Bedrock (UDP 19132) and Geyser’s Nethernet signaling have extra networking needs; a host must support them for crossplay to work.</p></div>
+        <div class="card"><h3>Bandwidth &amp; TOS</h3><p>Free plans often limit bandwidth or prohibit certain workloads. Large player counts or heavy activity can violate limits. Always read the provider’s terms.</p></div>
+        <div class="card"><h3>No payment</h3><p>Free tiers normally require no credit card. If a provider asks for payment to avoid a shutdown, that is a paid plan, not the free tier.</p></div>
+        <div class="card"><h3>No SLA</h3><p>Free services usually offer no uptime guarantee or support. Plan for downtime and keep backups.</p></div>
+      </div>
+      <div class="callout"><strong>Bottom line:</strong> free hosting can work well for a small server, but true 24/7 reliability usually needs a paid or always-on plan. Treat free tiers as “usually available, not guaranteed,” and keep the backup/restore workflow ready.</div>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <div class="wrap">
+      <h2>FAQ</h2>
+      <details><summary>What is crossplay?</summary><p>It lets players on different devices/editions play together. GeyserMC bridges Bedrock players into the Java server, and Floodgate handles their Xbox login.</p></details>
+      <details><summary>Do Bedrock players need to install anything?</summary><p>No mods or add-ons are required to join. They connect to the server address/port in their Bedrock client.</p></details>
+      <details><summary>Why is the server whitelisted?</summary><p>A whitelist keeps the community safe and controls who joins. Ask an admin to add your username.</p></details>
+      <details><summary>What happens if the server restarts?</summary><p>Your world is saved and backed up; you rejoin like normal. Use an admin if you need to restore an older backup.</p></details>
+      <details><summary>Is it really free?</summary><p>The software and hosting described are free-tier/OSS. Free tiers have the limits explained above; a paid plan may be needed for guaranteed uptime.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div><strong>BlockCrossplay</strong> — free Java + Bedrock Minecraft server.</div>
+    <div class="muted">Paper · GeyserMC · Floodgate · EssentialsX · LuckPerms · WorldEdit · CoreProtect</div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
