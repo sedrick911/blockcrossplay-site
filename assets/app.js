@@ -7,7 +7,7 @@
   "use strict";
 
   // Replace with your real public address (IP or domain) once the server is hosted.
-  const SERVER_IP = "<your server IP or domain>";
+  const SERVER_IP = "203.0.113.45";
 
   const $ = (sel) => document.querySelector(sel);
 
